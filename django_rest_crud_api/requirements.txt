@@ -1,0 +1,17 @@
+# ============================================================
+# REQUIREMENTS.TXT
+# ============================================================
+# This file lists all Python packages your project needs.
+# Anyone can recreate the exact environment with:
+#   pip install -r requirements.txt
+#
+# WHY THIS MATTERS:
+# - Reproducibility: same code works on every computer
+# - No "it works on my machine" problems
+# ============================================================
+
+Django>=4.2,<5.1
+djangorestframework>=3.14
+# Optional but very useful for development:
+# django-cors-headers   # if you later connect a React/Vue frontend
+# django-filter         # advanced filtering on list endpoints
